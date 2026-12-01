@@ -1,0 +1,6 @@
+{
+  "name": "Pedoman Silabus, Kisi-Kisi & Soal Olimpiade ATMA",
+  "description": "Portal resmi Silabus, Kisi-Kisi Kompetensi, Contoh Soal HOTS, dan Matriks Ujian Olimpiade Akademik ATMA (Kategori A, B, dan C) — LKP Prestasi Nusantara.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
