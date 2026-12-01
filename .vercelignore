@@ -1,0 +1,16 @@
+# Dependencies & build artifacts (built cleanly on Vercel)
+node_modules
+.angular
+dist
+out-tsc
+tmp
+
+# Local verification & AI Studio workspace metadata
+.playwright-cli
+.aistudio
+
+# Environment & logs
+.env
+.env.*
+!.env.example
+*.log
