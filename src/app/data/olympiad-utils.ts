@@ -24,6 +24,8 @@ export const OFFICIAL_ASSETS = {
   logoPuspresnas: '/assets/aistudio/image_eea6fe56.png',
 } as const;
 
+export const DASHBOARD_OSN_URL = 'https://ujiancbt.ai.studio/';
+
 export const ALL_DOCUMENTS: readonly CategoryDocument[] = [
   KATEGORI_A_DATA,
   KATEGORI_B_DATA,

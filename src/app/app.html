@@ -9,15 +9,15 @@
       <!-- Zone 1: Single-element Brand Wordmark -->
       <a
         href="#top"
-        class="font-bold text-base sm:text-lg tracking-tight text-[#0f294d] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f294d] rounded"
+        class="font-bold text-sm sm:text-lg tracking-tight text-[#0f294d] whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f294d] rounded"
       >
-        Pedoman Olimpiade ATMA
+        Pedoman <span class="hidden sm:inline">Olimpiade </span>ATMA
       </a>
 
       <!-- Zone 2: Clean Single-Line Nav Links -->
       <nav
         aria-label="Navigasi dokumen"
-        class="hidden md:flex items-center gap-6 text-sm font-medium text-slate-600"
+        class="hidden lg:flex items-center gap-6 text-sm font-medium text-slate-600"
       >
         <a
           href="#ringkasan"
@@ -46,16 +46,28 @@
         </a>
       </nav>
 
-      <!-- Zone 3: Single Primary Action -->
-      <div class="flex items-center shrink-0">
+      <!-- Zone 3: Dashboard OSN Return + PDF Action -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a
+          [href]="dashboardOsnUrl"
+          target="_top"
+          rel="noopener noreferrer"
+          aria-label="Kembali ke Dashboard OSN"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-1.5 text-xs font-semibold text-[#0f294d] bg-amber-50 hover:bg-amber-100 border border-amber-400 rounded-lg transition-colors whitespace-nowrap shrink-0 min-h-[38px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f294d]"
+        >
+          <mat-icon class="text-[16px]! w-4! h-4! leading-4! text-amber-800">arrow_back</mat-icon>
+          <span><span class="hidden md:inline">Kembali ke </span>Dashboard OSN</span>
+        </a>
+
         <a
           [href]="activePdfUrl()"
           target="_blank"
           rel="noopener noreferrer"
-          class="inline-flex items-center gap-1.5 px-3.5 py-2 text-xs font-semibold text-white bg-[#0f294d] hover:bg-[#1e3a8a] rounded-lg transition-colors whitespace-nowrap shrink-0 min-h-[38px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f294d]"
+          [attr.aria-label]="activePdfLabel()"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3.5 py-2 text-xs font-semibold text-white bg-[#0f294d] hover:bg-[#1e3a8a] rounded-lg transition-colors whitespace-nowrap shrink-0 min-h-[38px] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f294d]"
         >
           <mat-icon class="text-[16px]! w-4! h-4! leading-4!">download</mat-icon>
-          <span>{{ activePdfLabel() }}</span>
+          <span><span class="hidden sm:inline">Unduh </span>PDF<span class="hidden sm:inline">{{ activeCategory() === 'ALL' ? '' : ' ' + activeCategory() }}</span></span>
         </a>
       </div>
     </div>
@@ -328,7 +340,7 @@
 
   <footer class="border-t border-slate-200 bg-white mt-12 no-print">
     <div
-      class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm text-slate-600"
+      class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-20 sm:pb-20 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4 text-xs sm:text-sm text-slate-600"
     >
       <div>
         <p class="font-semibold text-slate-900">
@@ -347,4 +359,16 @@
       </a>
     </div>
   </footer>
+
+  <!-- Sticky Button: Kembali ke Dashboard OSN -->
+  <a
+    [href]="dashboardOsnUrl"
+    target="_top"
+    rel="noopener noreferrer"
+    aria-label="Kembali ke Dashboard OSN"
+    class="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-40 inline-flex items-center gap-2 px-4 py-2.5 min-h-[44px] text-xs sm:text-sm font-semibold text-white bg-[#0f294d] hover:bg-[#1e3a8a] border border-amber-400/75 border-b-2 border-b-amber-500 rounded-xl shadow-md transition-colors whitespace-nowrap focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0f294d] no-print"
+  >
+    <mat-icon class="text-[18px]! w-[18px]! h-[18px]! leading-[18px]! text-amber-300">arrow_back</mat-icon>
+    <span>Kembali ke Dashboard OSN</span>
+  </a>
 </div>

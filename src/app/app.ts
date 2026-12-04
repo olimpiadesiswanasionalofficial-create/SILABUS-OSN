@@ -11,6 +11,7 @@ import {CategoryDocumentView} from './components/category-document';
 import {
   ALL_DOCUMENTS,
   CategoryFilter,
+  DASHBOARD_OSN_URL,
   filterDocuments,
   OFFICIAL_ASSETS,
   SUBJECT_FILTERS,
@@ -26,6 +27,7 @@ import {
 })
 export class App {
   readonly assets = OFFICIAL_ASSETS;
+  readonly dashboardOsnUrl = DASHBOARD_OSN_URL;
   readonly allDocuments = ALL_DOCUMENTS;
   readonly subjectFilters = SUBJECT_FILTERS;
 

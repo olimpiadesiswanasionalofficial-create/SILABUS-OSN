@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   ALL_DOCUMENTS,
+  DASHBOARD_OSN_URL,
   evaluatePracticeSelection,
   filterDocuments,
   getDocumentsForFilter,
@@ -10,12 +11,13 @@ import {
   sumSubjectWeights,
 } from './olympiad-utils';
 
-test('all 7 official logo and stamp assets are configured with valid local paths', () => {
+test('all 7 official logo and stamp assets and dashboard return URL are configured accurately', () => {
   const entries = Object.values(OFFICIAL_ASSETS);
   assert.equal(entries.length, 7);
   for (const path of entries) {
     assert.ok(path.startsWith('/assets/aistudio/'), `Invalid path: ${path}`);
   }
+  assert.equal(DASHBOARD_OSN_URL, 'https://ujiancbt.ai.studio/');
 });
 
 test('all 3 categories (A, B, C) are loaded with complete 5 subjects each', () => {
